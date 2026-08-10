@@ -1,0 +1,243 @@
+/* General */
+* {
+  font-family: url('https://fonts.googleapis.com/css2?family=Coda+Caption&subset=sans-serif') "Coda Caption", sans-serif;
+  padding: 5px;
+  background-color: #C3E8F8;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  border-radius: 5px;
+}
+
+.allBody{
+  background-color: #bfabd8;
+  background-image: url("./img/wallpaper_celeste.png");
+  background-size: cover;
+  margin-bottom: 5px;
+  padding: 5px;
+}
+
+img{
+  border-style: none;
+  max-width: 100%;
+}
+
+.header-img {
+  max-width: 100%;
+}
+
+.title1, .title2, .title3{
+  /* font-family: 'Pinyon Script'; */
+  font-family: url('https://fonts.googleapis.com/css2?family=Coda+Caption&subset=sans-serif') "Coda Caption", sans-serif;
+  padding: 0;
+  font-size: 24px;
+  display: inline-block;
+}
+
+.title1{
+  color: rgb(128, 23, 128);
+}
+
+.title2{
+  color: rgb(5, 129, 11);
+}
+
+.title3{
+  color: rgb(163, 66, 66);
+}
+
+.slogan{
+  font-size: 70px;
+  font-family: 'Rubik Maps', serif;
+  color:rgb(163, 66, 66);
+  text-shadow: 2px 2px 7px #4631a3;
+}
+
+.presentation-title {
+  width: 90%;
+  font-family: 'Rock Salt';
+  font-size: 20px;
+  margin: 20px 7px;
+  padding: 7px;
+  margin-left: 5%;
+  margin-bottom: 0%;
+  padding-bottom: 2px;
+}
+
+.presentation-paragraph {
+  color: rgb(14, 13, 13);
+  width: 90%;
+  padding: 13px;
+}
+
+.left-col {
+  margin: auto;
+  width: 90%;
+  height: auto;
+}
+
+.sidebar {
+  float: left;
+  margin: 20 auto;
+  width: 30%;
+  height: auto;
+  padding: 1%;
+
+}
+
+/* Images */
+
+#carouselExampleDark {
+  margin: 0 15%;
+  padding: 0px;
+}
+
+.carousel-item {
+  margin: 0px;
+  padding: 0px;
+}
+
+h5{
+  font-family: 'Bungee Shade', serif;
+  color: blueviolet;
+}
+
+/* Footer */
+
+.title-footer{
+  font-family: 'Rock Salt';
+  font-size: 20px;
+}
+
+.divPrincipalFooter {
+  margin:auto;
+  padding:auto;
+  color: rgb(227, 226, 243);
+}
+
+.divPrincipalFooter {
+  color: #281be9;
+}
+
+.redes-sociales {
+	background-color: #c969ba;
+	text-align: center;
+	padding: 20px 0;
+}
+
+.redes-sociales a {
+	display: inline-block;
+	font-style:20px;
+	width: auto;
+	height: auto;
+	padding: auto;
+	border-radius: 50%;
+	color: #281be9;
+	margin: 0 10px;
+}
+
+.icons{
+    height: 50px;
+}
+
+.hr{
+	margin: 15px;
+}
+
+.pfooter{
+	background-color: #32E41C;
+	font-size: 17px;
+}
+
+.Luis-Miguel-Lucatti{
+	margin-left: 4px;
+	text-decoration: none;
+	color: #4584FD;
+	font-size: 18.5px;
+}
+
+.icons {
+  height: 50px;
+}
+
+.hr {
+  margin: 15px;
+}
+
+.experiences-carrers{
+  color:rgb(39, 36, 39);
+  font-size: 20px;
+}
+
+.pfooter {
+  color:rgb(100, 94, 94);
+  font-size: 8px;
+}
+
+@media screen and (max-width: 1087px) {
+  .pfooter {
+    font-size: 30px;
+  }
+}
+
+@media screen and (max-width: 993px) {
+  .title1, .title2, .title3 {
+    font-size: 20px;
+  }
+
+    #header-principal {
+    display: grid;
+  }
+  
+  .slogan{
+    font-size: 35px;
+  }
+}
+
+@media screen and (max-width: 819px) {
+  .pfooter {
+    font-size: 17px;
+  }
+
+  .redes-sociales h1 {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 772px) {
+  .title1, .title2, .title3 {
+    font-size: 20px;
+  }
+
+  .slogan{
+    font-size: 25px;
+  }
+}
+
+@media screen and (max-width: 698px) {
+  .pfooter {
+    font-size: 12px;
+  }
+
+
+  .title1, .title2, .title3 {
+    font-size: 18px;
+  }
+  
+  .slogan{
+    font-size: 55px;
+  }
+}
+
+@media screen and (max-width: 300px) {
+  .redes-sociales a {
+    display: inline-block;
+    font-style: 20px;
+    width: 70px;
+    height: 50px;
+    padding: 14px 0;
+    border-radius: 50%;
+    color: #fff;
+    margin: 0 10px;
+  }
+}
